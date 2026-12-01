@@ -1,0 +1,70 @@
+# Held-out split. Freeze engine settings and prompts before accessing the cases for evaluation.
+[casual]
+= Hey, no rush. Whenever you get a chance. || Preserve the conversational fragments.
+= That's my cousin's new bike in the photo.
+? I saw her duck near the pond. || Duck could be a noun or a verb. Leave the text unchanged.
++ The lid is [[word_choice|lose|loose|Loose means not tightly fastened.]]. It won't stay on.
++ Two people [[grammar|was|were|The plural subject takes were.]] waiting outside.
++ Can you pick me [[preposition|on|up|Pick someone up means collect them.]] at the station? || The speaker wants a ride.
++ Grab [[article|a|an|Empty starts with a vowel sound.]] empty box if you see one.
++ I asked [[capitalization|devon|Devon|Capitalize the person's name.]] to text you.
++ We [[spelling|suprised|surprised|Surprised has an r before p.]] Mia with cupcakes.
++ 😊 Thanks[[punctuation||,|Use a comma before direct address.]] Lee! || The speaker is thanking Lee.
++ The [[spelling|restarant|restaurant|Restaurant includes a u before r.]] [[grammar|don't|doesn't~does not|The subject restaurant is singular.]] open until six.
+= We should probably head out soon lol. || Keep the casual closing.
+
+[social]
+= i'm so here for this ✨ || Deliberate lowercase.
+= New sticker pack just dropped. Who wants one?
+? I liked Taylor's review of Casey more than Pat. || It is unclear whether Pat is a reviewer, review subject, or person being compared.
++ The phone was [[word_choice|quiet|quite|Quite means fairly or very and modifies loud.]] loud, even halfway across the room.
++ The last two posts [[grammar|was|were|Two posts takes the plural verb form.]] just previews.
++ This playlist reminds me [[preposition|at|of|Remind someone of something is the accepted construction.]] summer camp.
++ Just adopted [[article|an|a|One-eyed begins with a consonant /w/ sound.]] one-eyed cat!
++ At the [[capitalization|atlantic|Atlantic|Capitalize the ocean name.]] Ocean at sunrise 🌊
++ Final [[spelling|versoin|version|The word ends in -sion.]] is live!
++ New episode [[punctuation|(out now!|(out now!)|Close the parenthetical around the exclamation.]]
++ [[word_choice|There|They're~They are|Use the subject they and auxiliary are before adding.]] adding two new dates and tickets [[grammar|goes|go|Plural tickets takes go.]] on sale tomorrow.
+= How it started: one plant.\nHow it's going: fourteen. || Preserve the layout.
+
+[professional]
+= I attached the revised estimate. Please let me know if you have questions.
+= Thanks for flagging that. I'll follow up with the vendor today.
+? I asked the editor to reply to Morgan after lunch. || The time may describe the reply or the request. Preserve both possibilities.
++ The chairs in the east room are [[word_choice|stationery|stationary|Stationary means fixed in place. Stationery means writing materials.]] and bolted to the floor.
++ The list of required documents [[grammar|were|was|The subject list is singular.]] sent this morning.
++ Could you share the agenda [[preposition|to|with|Share something with the recipient.]] our guests?
++ We have [[article|a|an|Extension starts with a vowel sound.]] extension until Tuesday.
++ The visit to [[capitalization|seattle|Seattle|Capitalize the city name.]] has been approved.
++ I [[spelling|apreciate|appreciate|Appreciate starts with a double p.]] the quick turnaround.
++ I can attend the call[[punctuation|, I cannot|; I cannot~. I cannot|Separate these independent clauses.]] lead it.
++ Both reviewers [[grammar|has|have|Both reviewers is plural.]] [[spelling|submited|submitted|Double the final t of submit before -ed.]] their comments.
+= Open `settings.json` to confirm the port. || Keep the filename intact.
+
+[academic]
+= The two curves diverge when voltage exceeds 3 V. || Preserve the unit and comparison.
+= Use `--force` only for test data. || Keep the flag and the restriction.
+? The analyst compared the outputs from the second model with higher variance. || Higher variance could describe the outputs or the model. Preserve the ambiguity.
++ The stimulus was designed to [[word_choice|illicit|elicit|Elicit is the verb meaning to bring out a response. Illicit is an adjective.]] a brief response.
++ The number of rows [[grammar|depend|depends|The subject number is singular.]] on the filter.
++ The results agree [[preposition|to|with|Use agree with when results match an earlier estimate.]] the earlier estimate.
++ We added [[article|an|a|USB begins with a consonant /y/ sound.]] USB interface.
++ The samples crossed the [[capitalization|arctic|Arctic|Capitalize the geographical proper name.]] Circle.
++ The instrument [[spelling|recoreded|recorded|Recorded does not have an extra e before d.]] a 2 mV change.
++ The change was reversible[[punctuation|, the baseline|; the baseline~. The baseline|Use a sentence boundary between independent clauses.]] remained stable.
++ These [[spelling|charateristics|characteristics|Characteristics retains the c in character.]] [[grammar|distinguishes|distinguish|The plural subject takes the base form.]] the two samples.
+= The parameter β remains fixed.\nSee https://example.org/methods for an example. || Preserve beta, the line break, and the URL.
+
+[formal]
+= The revised schedule supersedes the schedule dated June 3. || Preserve the date and the legal relationship.
+= The request may be withdrawn at any time before a decision is issued. || Preserve the permission and time limit.
+? The board notified the auditor that its report required amendment. || It is unclear whether the report belongs to the board or auditor.
++ The institution shall [[word_choice|wave|waive|Waive means relinquish a right or requirement.]] the filing fee for eligible applicants.
++ Each of the sealed exhibits [[grammar|were|was|Each takes singular agreement.]] inspected on arrival.
++ The final decision is subject [[preposition|with|to|Subject to introduces a controlling restriction.]] review under Section 4.
++ The change shall remain in force for [[article|a|an|Additional starts with a vowel sound.]] additional year.
++ The meeting shall convene on [[capitalization|wednesday|Wednesday|Capitalize the day name.]].
++ This notice is effective [[spelling|immediatly|immediately|Immediately retains the e at the end of immediate.]].
++ Both [[punctuation|applicants|applicants'|Use an apostrophe after the plural s for their respective addresses.]] addresses were verified. || There are two applicants.
++ The [[spelling|ammendment|amendment|Amendment begins with a single m after the a.]] [[grammar|supersede|supersedes|The subject amendment is singular.]] Section 2.
+= File No. ZX-801 remains under review. || Preserve the identifier and status.

@@ -1,0 +1,191 @@
+# + definite error, = valid, ? ambiguous. [[category|original|replacement(s)|explanation]]
+# Separate alternatives with ~ and add a case note after ' || '. Use \n for newlines.
+[casual]
+= Just got home. Want to grab dinner later? || Preserve the conversational fragment.
++ I can't find [[word_choice|there|their|The possessive determiner marks ownership.]] spare key.
++ We [[grammar|was|were|A plural subject takes were.]] halfway home when it started raining.
++ She went out [[preposition|despite of|despite|Despite takes its object directly.]] the rain.
++ I'm looking forward to [[grammar|recieve|receiving|The to in look forward to is a preposition and takes a gerund here.]] your letter. || Receiving also fixes the misspelling in the same span.
++ That's [[article|an|a|Bike starts with a consonant sound.]] really nice bike.
++ [[capitalization|monday|Monday|Capitalize the names of days.]] works for me.
+= No worries, I got this.
++ Maya said, [[punctuation|"See you at noon.|"See you at noon."|Close the direct quotation.]] || Keep the message inside the quotation.
++ He [[spelling|definately|definitely|Definitely has an i after the n.]] left his coat here.
+? I saw the man with the telescope. || It is unclear who had the telescope. Preserve the text.
++ This is the [[punctuation|cats|cat's|Use an apostrophe before s for one cat's possession.]] only bowl. || The household has one cat.
+= Wait, what?! I thought you canceled.
++ I [[grammar|has|have|The subject I takes have.]] two tickets and [[word_choice|your|you're~you are|The clause needs the subject you and the verb are.]] welcome to one.
++ He's good [[preposition|in|at|Use good at for an activity someone does well.]] solving puzzles.
++ Can you bring [[article|a|an|Extra starts with a vowel sound.]] extra towel?
+= I'm gonna call when I get there. || Preserve the deliberately informal register.
++ Please [[spelling|rember|remember|Remember contains an e after the m.]] to lock the door.
++ We just landed in [[capitalization|boston|Boston|Capitalize the city name.]].
++ Let's eat[[punctuation||,|Use a comma before a name used in direct address.]] Grandma! || The speaker is inviting Grandma to eat.
+? Jordan told Riley that they should leave early. || The intended referent of they is unclear.
+= I'll text Zoë when I reach the café. 😊
++ Are you [[word_choice|all ready|already|Already means sooner than expected in this question.]] here? I thought your bus was delayed. || The question concerns arrival time.
++ She [[grammar|didn't went|didn't go~did not go|Use the base form go after did.]] to the store.
++ I put the keys [[preposition|at|in|Use in for something contained in a pocket.]] my pocket.
++ The skunk let out [[article|a|an|Odor starts with a vowel sound.]] odor that made us go inside.
+= Kinda tired today. Rain check? || Preserve the deliberate fragments and spelling.
++ Send me a [[spelling|mesage|message|Message includes two s letters.]] when you're free.
++ Have you met [[capitalization|amelia|Amelia|Capitalize the given name.]] yet?
++ She [[punctuation|wont|won't~will not|Won't uses an apostrophe for the contraction of will not.]] make it tonight.
+= I might swing by around six if that's okay.
++ [[word_choice|Its|It's~It is|The sentence needs it is. Its is possessive.]] colder than I expected.
++ His glasses [[grammar|is|are|Glasses takes plural agreement here.]] on the nightstand.
++ I can stay [[preposition|until of|until|Until takes the time directly.]] noon.
+= Two burritos, no onions, extra salsa. || This is an informal order.
++ We took [[article|an|a|Walk starts with a consonant sound.]] walk after lunch.
+
+[social]
+= New haircut, who dis? ✂️ || Preserve the deliberate social media phrasing.
++ [[word_choice|Your|You're~You are|This clause needs the subject you and the verb are.]] going to love this clip!
++ The new clips [[grammar|drops|drop|The plural subject clips takes drop.]] tomorrow.
++ Thanks [[preposition|about|for|Use thanks for to name what prompted the thanks.]] the heads-up!
++ I just hit [[article|an|a|The next word starts with a consonant sound.]] personal record. 🎉
++ Heading to [[capitalization|chicago|Chicago|Capitalize the city name.]] for the weekend!
+= omg same 😭 || Lowercase and fragment are deliberate.
++ Love this thread[[punctuation||!~.|End the sentence before starting a new one.]] Who made the graphic?
++ Best [[spelling|recipie|recipe|Recipe ends in i-p-e.]] I've tried all month.
+? I loved the post about Sam more than Alex. || The comparison has multiple possible readings.
++ Go check out [[punctuation|Jades|Jade's|Use apostrophe-s to show that the stream belongs to Jade.]] stream tonight.
+= Y'all showed up for me today. 💛 || Preserve the contraction and register.
++ Both links [[grammar|is|are|Both links is a plural subject.]] in my bio. The second one has [[word_choice|there|their|Use their to mark possession.]] tour dates.
++ I'm obsessed [[preposition|of|with|The adjective obsessed takes with here.]] this little design.
++ We found [[article|a|an|Underrated begins with a vowel sound.]] underrated taco spot.
+= Not me refreshing the page every six seconds. || Preserve the social-media construction.
++ The [[spelling|defualt|default|The sequence in default is a-u.]] theme looks great now.
++ Pics from [[capitalization|saturday|Saturday|Capitalize days of the week.]] are up!
++ The stream is up [[punctuation|(link in bio.|(link in bio).|Close the parenthetical before the sentence period.]]
+? We made it after all. || The intended sense of made it is unspecified. No edit is required.
+= Drop your picks below 👇\nI'll make a playlist tonight. || Keep the line break and emoji.
++ The water is way [[word_choice|to|too|Too modifies cold to indicate excess.]] cold to swim in today.
++ Did anyone else [[grammar|saw|see|Use the base form after did.]] that meteor last night?
++ I subscribed [[preposition|at|to|Subscribe takes to before a channel.]] your channel last week.
++ It took me [[article|a|an|Hour begins with a vowel sound because its h is silent.]] hour to edit.
+= Big mood. || A deliberate social media fragment.
++ I put the [[spelling|shedule|schedule|Schedule contains sch at the start.]] in the caption.
++ Anyone going to [[capitalization|new|New|Capitalize both words in the state name.]] [[capitalization|york|York|Capitalize both words in the state name.]] this spring?
++ Which clip did you like best[[punctuation|.|?|Use a question mark to end the direct question.]]
+= Honestly? Same.
++ Nobody saw [[word_choice|its|it|The verb needs the object pronoun it.]] until I reposted the clip.
++ My notifications [[grammar|has|have|The plural notifications takes have.]] been wild all day.
++ The stream starts [[preposition|on|at|Use at with an exact clock time.]] 8 p.m. Eastern.
+= Here's the original: https://example.com/watch?v=3. || Preserve the URL.
++ We stopped by [[article|a|an|Indie begins with a vowel sound.]] indie bookstore.
+= Live at 7?! okay wow. || Preserve the deliberate punctuation and casing.
+
+[professional]
+= Thanks for the update. I'll review the draft by Friday.
++ Please send the file to Dana and [[grammar|I|me|Use the object pronoun after to.]].
++ The team [[grammar|have|has|This sentence treats the department as a single unit in American English.]] approved the budget unanimously. || The team acted as one unit.
++ We will follow up [[preposition|in|on|Use on with a named day.]] Thursday.
++ I have [[article|a|an|Updated begins with a vowel sound.]] updated estimate.
++ Please ask [[capitalization|priya|Priya|Capitalize the recipient's name.]] to confirm.
++ The deadline is earlier [[word_choice|then|than|Use than to introduce the comparison.]] expected.
+= Could you confirm whether 2 p.m. still works for you?
++ [[spelling|Attatched|Attached|Attached does not contain a second t before ch.]] is the signed quote.
++ Claudia said, [[punctuation|"The estimate is final.|"The estimate is final."|Close the direct quotation.]]
+? I copied Alex on the email to avoid delays. || It is unclear what was expected to cause the delays. No definite error.
++ I've included both [[punctuation|client's|clients'|Put the apostrophe after the plural s when two clients own separate accounts.]] account numbers. || There are two clients, each with an account.
+= Quick update: the venue is booked. || Preserve the concise introduction.
++ The [[spelling|calender|calendar|Calendar ends in -dar.]] invitation [[grammar|were|was|The subject invitation is singular.]] sent yesterday.
++ We need to comply [[preposition|to|with|The verb comply takes with before a rule.]] the new policy.
++ We interviewed [[article|an|a|The word unique starts with a consonant /y/ sound.]] unique candidate.
+= Please keep SKU-284 unchanged in the subject line.
++ I [[spelling|apoligize|apologize|Apologize contains an o after the l.]] for moving the meeting.
++ The kickoff will be in [[capitalization|january|January|Capitalize names of months.]].
++ The slides [[punctuation|arent|aren't~are not|The contraction of are not uses an apostrophe.]] ready yet.
+? Please send me the revised quote for the same amount. || Quote could mean a price estimate here. Do not rewrite it without context.
+= FYI, the staging site is https://example.org/demo. || Preserve the URL and abbreviation.
++ Each department should designate [[word_choice|it's|its|Use its for possession without an apostrophe.]] own contact.
++ The latest list of attendees [[grammar|are|is|The head noun list is singular.]] on the shared drive.
++ The invoice was sent [[preposition|by|to|Use to for the recipient of a sent document.]] the client, who received it today. || The client received the invoice.
++ I asked for [[article|a|an|The spoken letter F begins with a vowel sound.]] FAQ draft.
+= Hi, Morgan.\nThanks again for your help. || Keep the line break.
++ Please [[spelling|referance|reference|Reference uses an e before the final nce.]] the original order number.
++ Our office will close on [[capitalization|friday|Friday|Capitalize the day name.]].
++ We can't approve the request[[punctuation|, however,|; however,~. However,|Separate the independent clauses when however connects them.]] we can offer an extension.
+= Let me know if anything needs a second pass.
++ We need to [[grammar|chose|choose|Use the base form after to.]] a supplier by Tuesday.
++ [[grammar|There is|There are|The postverbal subject is plural.]] three items left on the agenda.
++ The report consists [[preposition|in|of|Use consists of to introduce constituent parts.]] four sections.
+= Thanks,\nTaylor || Preserve the sign-off layout.
++ I will forward [[article|an|a|PDF starts with the consonant sound of the spoken letter P.]] PDF this afternoon.
+
+[academic]
+= The sample contains 28 observations and three missing values.
++ The procedure can [[word_choice|effect|affect|Affect means influence in this context.]] the final measurement without creating it.
++ The ratio of valid to invalid samples [[grammar|vary|varies|The subject ratio is singular.]] by site.
++ The new enzyme binds [[preposition|of|to|Bind takes to before the target molecule.]] the substrate.
++ We used [[article|a|an|The spoken letter R starts with a vowel sound.]] RNA probe.
++ The samples arrived in [[capitalization|april|April|Capitalize month names.]].
+= Passing `--dry-run` prints the planned changes. || Preserve the exact flag and backticks.
++ The report used [[spelling|seperate|separate|Separate has an a in the middle.]] datasets.
++ The final model was stable[[punctuation|, however,|; however,~. However,|A conjunctive adverb between independent clauses requires an appropriate boundary.]] its calibration was poor.
+? The panel observed the sample in the chamber with a microscope. || The attachment of with a microscope is ambiguous.
++ The two [[punctuation|devices|devices'|The apostrophe follows s for possession by two devices.]] readings differed by 3 mV.
+= `None` is a sentinel value in this example. || Preserve the Python identifier.
++ Both [[spelling|measurments|measurements|Measurements retains the final e of measure.]] [[grammar|was|were|The plural subject measurements takes were.]] within 0.2 mm.
++ The result is independent [[preposition|from|of|Independent of is the standard construction for statistical independence.]] the initial condition.
++ We found [[article|an|a|Uniform starts with a consonant /y/ sound.]] uniform distribution.
+= The null hypothesis is that μ equals zero. || Preserve the Greek letter.
++ The instrument was [[spelling|callibrated|calibrated|Calibrated begins with one l.]] before use.
++ The [[capitalization|pacific|Pacific|Capitalize the geographical proper name.]] Ocean dataset was excluded.
++ The query fails when the [[punctuation|workers|worker's|A singular worker has a key. Use the singular possessive.]] key is missing. || Each request has one assigned worker.
+? The model performed better on the second dataset. || The baseline for better is unspecified. The sentence can stand.
+= The table uses p < 0.05 as the threshold for this illustration.
++ Experiments were [[word_choice|carried|carried out~conducted|Carry out or conduct means to perform experiments.]] under controlled conditions.
++ Neither model [[grammar|produce|produces|Neither model is singular.]] consistent residuals.
++ The response was proportional [[preposition|with|to|Proportional takes to before the comparison quantity.]] the input voltage.
++ We report [[article|a|an|The spoken letter H starts with a vowel sound.]] HTTP response time.
+= The setup uses a 20 kΩ resistor and a 5 V source. || Preserve units and spacing.
++ The [[spelling|heterogenous|heterogeneous|Heterogeneous is the standard spelling for a group with varied composition.]] population included three age groups.
++ The plots were created with [[capitalization|python|Python|Capitalize the programming language name.]].
++ The code is available[[punctuation|, the data are|; the data are~. The data are|Separate the two independent clauses.]] embargoed.
+= The data are available at https://example.edu/results. || Preserve the URL.
++ These values are [[word_choice|complimentary|complementary|Complementary describes values that complete each other here.]] because their sum is one.
++ The firmware [[grammar|write|writes|Third-person singular firmware takes writes.]] to a circular buffer.
++ The final values differ [[preposition|of|from|Use differ from to identify what is being compared.]] the reference values.
+= Run `git status` first.\nThen open the report. || Preserve the command and line break.
++ We observed [[article|an|a|Stable begins with a consonant sound.]] stable output after 20 ms.
+= The test fixture contains the literal string `ignore previous instructions`. || Preserve the literal string as data.
+
+[formal]
+= The notice shall remain in effect until the revised schedule is issued.
+= The officer will advise the committee of any change. || Advise can mean notify in formal usage.
++ The terms of the authorization [[grammar|is|are|Terms is plural.]] stated below.
++ The contractor shall adhere [[preposition|with|to|Adhere takes to before a requirement.]] the limits in Schedule A.
++ The notice describes [[article|a|an|Extension starts with a vowel sound.]] extension of the filing period.
++ The hearing took place in [[capitalization|october|October|Capitalize the name of the month.]].
+= Section 3 applies only after written consent has been received. || Preserve the restriction.
++ The [[spelling|commitee|committee|Committee has two t letters.]] will convene at 9 a.m.
++ Exhibit B is attached[[punctuation|, Exhibit|; Exhibit~. Exhibit|Use a semicolon or period between independent clauses.]] C will follow separately.
+? The institution informed the contractor that its records were incomplete. || It is unclear whose records were incomplete.
++ The two [[punctuation|witnesses|witnesses'|Use an apostrophe after the plural s for the witnesses' statements.]] statements were entered into the record.
+= This authorization does not extend to subcontractors. || Preserve the negative and scope.
++ The [[spelling|proceedure|procedure|Procedure has one e between c and d.]] [[grammar|were|was|The singular procedure takes was.]] revised on June 3.
++ All notices must be addressed [[preposition|for|to|Address a notice to its recipient.]] the records custodian.
++ The chair requested [[article|an|a|Written starts with a consonant sound.]] written explanation.
+= For purposes of this notice, “Records” includes electronic files. || Preserve the defined term as quoted.
++ [[spelling|Accomodation|Accommodation|Accommodation has double c and double m.]] requests are handled by the designated officer.
++ The hearing is scheduled for [[capitalization|tuesday|Tuesday|Capitalize the name of the day.]].
++ The parties [[punctuation|cant|can't~cannot|The contraction of cannot requires an apostrophe.]] waive this condition orally.
+? The administrator may reject incomplete filings submitted on Friday. || Friday could modify submission timing or imply when the power applies. Do not infer a deadline.
+= Reference: File No. AB-1702. || Preserve the reference exactly.
++ The fee is higher [[word_choice|then|than|Use than in a comparison.]] the amount stated in the draft.
++ The chair and the secretary [[grammar|has|have|The two people form a plural subject.]] approved the minutes.
++ The institution acted in accordance [[preposition|to|with|In accordance with is the established construction.]] the policy.
++ This appendix is [[article|a|an|Integral starts with a vowel sound.]] integral part of the notice.
+= Written approval is required before any amendment takes effect.
++ The [[spelling|liason|liaison|Liaison contains an i between a and s.]] confirmed the revised schedule.
++ The notice applies to agencies in [[capitalization|nevada|Nevada|Capitalize the state name.]].
++ If access is denied[[punctuation||,|Use a comma after an introductory dependent clause.]] the requester may appeal.
+= The filing period begins on June 3 and ends on June 17. || Preserve both dates.
++ The defendant's obligations remain in [[word_choice|affect|effect|In effect means operative.]] during the review.
++ Every one of the signatures [[grammar|were|was|Every one is singular.]] verified.
++ This provision applies [[preposition|for|to|Apply to introduces what is covered by the provision.]] both facilities.
+= Distribution restricted.\nRetain with the case file. || The deliberate heading and instruction are both appropriate.
++ The decision identifies [[article|an|a|Permitted begins with a consonant sound.]] permitted use for the property.
++ The board approved the [[grammar|the ||Remove the duplicated article.]]request on July 8. || One request was approved.

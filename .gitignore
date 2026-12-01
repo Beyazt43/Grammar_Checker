@@ -1,0 +1,32 @@
+# Private project brief
+/offline_grammar_checker_project_specification.pdf
+
+# Local runtimes, model weights, and generated outputs
+.venv/
+.runtimes/
+__pycache__/
+*.gguf
+.phase1-pdf-preview/
+/benchmarks/runs/
+*.log
+*.log.*
+/grammar-checks.json
+/review.json
+
+# Local configuration and credentials
+.env
+.env.*
+*.env
+settings.local.json
+secrets/
+secrets.json
+credentials.json
+token.json
+tokens.json
+*api-key*.txt
+qwen-key.txt
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
